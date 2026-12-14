@@ -1,0 +1,8 @@
+titulo: El Cura contra el Chupacabras
+generos: Terror, Acción
+temas: Curas contra monstruos, Cultura latina
+anio: 2025
+duracion: 93
+critica: 6.3
+clasificacion: +16
+sinopsis: Un cura de pueblo se enfrenta a la criatura que se come las cabras de la comunidad.

@@ -1,0 +1,8 @@
+titulo: Los Pirujos
+generos: Animación, Comedia
+temas: Estilo Pixar
+anio: 2021
+duracion: 89
+critica: 6.7
+clasificacion: ATP
+sinopsis: Pequeños héroes azules viven grandes aventuras en un pueblo mágico.

@@ -1,0 +1,8 @@
+titulo: Ataque a los Titanes del Mercado
+generos: Animación, Acción
+temas: Anime, Cultura latina
+anio: 2023
+duracion: 104
+critica: 7.0
+clasificacion: +13
+sinopsis: Gigantes invaden el mercado central y solo un grupo de caseritos puede detenerlos.

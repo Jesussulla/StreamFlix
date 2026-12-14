@@ -1,0 +1,8 @@
+titulo: The VelociPastor
+generos: Terror, Acción
+temas: Curas contra monstruos
+anio: 2023
+duracion: 92
+critica: 6.1
+clasificacion: +16
+sinopsis: Un pastor contra un dinosaurio. La amenaza viene de la clausura.

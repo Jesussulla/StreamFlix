@@ -1,0 +1,8 @@
+titulo: Therians Invasores
+generos: Animación, Acción, Comedia
+temas: Therians, Animales
+anio: 2025
+duracion: 91
+critica: 6.5
+clasificacion: ATP
+sinopsis: Ríe, corre y únete a esta increíble misión: una aventura fuera de control.

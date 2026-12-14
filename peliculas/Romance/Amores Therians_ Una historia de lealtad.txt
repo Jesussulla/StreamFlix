@@ -1,0 +1,8 @@
+titulo: Amores Therians
+generos: Romance, Comedia
+temas: Therians, Animales
+anio: 2025
+duracion: 121
+critica: 7.7
+clasificacion: +16
+sinopsis: Una historia de amor con cuatro patas, contada por el director de Amores Perros.

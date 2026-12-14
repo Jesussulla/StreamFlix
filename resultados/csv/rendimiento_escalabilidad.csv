@@ -1,0 +1,5 @@
+﻿usuarios;interacciones;cf_entrenamiento_ms;cf_latencia_ms;hibrido_entrenamiento_ms;hibrido_latencia_ms
+300;8276;32.2;0.072;137.1;0.149
+600;16773;109.2;0.072;409.5;0.177
+1200;33120;445.0;0.062;954.9;0.177
+2400;66878;1801.0;0.061;3183.4;0.171

@@ -1,0 +1,8 @@
+titulo: El Chapulín Colorado
+generos: Acción, Comedia
+temas: Superhéroes, Chespirito, Cultura latina
+anio: 2025
+duracion: 108
+critica: 7.9
+clasificacion: ATP
+sinopsis: Un héroe diferente en una gran aventura. ¡No contaban con su astucia!

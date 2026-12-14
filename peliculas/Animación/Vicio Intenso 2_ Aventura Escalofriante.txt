@@ -1,0 +1,8 @@
+titulo: Vicio Intenso 2
+generos: Animación, Comedia
+temas: La mente, Estilo Pixar
+anio: 2025
+duracion: 96
+critica: 7.5
+clasificacion: ATP
+sinopsis: Una aventura llena de locura y diversión dentro de una mente muy intensa.

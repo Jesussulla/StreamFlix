@@ -1,0 +1,8 @@
+titulo: Mesl
+generos: Animación, Comedia
+temas: Fútbol, Estilo Pixar
+anio: 2023
+duracion: 97
+critica: 7.6
+clasificacion: ATP
+sinopsis: Un extraterrestre llega a la Tierra azul para convertirse en el mesías del fútbol.

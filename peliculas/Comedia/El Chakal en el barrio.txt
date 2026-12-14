@@ -1,0 +1,8 @@
+titulo: El Chakal
+generos: Comedia
+temas: Chespirito, Cultura latina
+anio: 2019
+duracion: 90
+critica: 7.1
+clasificacion: ATP
+sinopsis: Las travesuras de siempre en la vecindad más famosa del barrio.

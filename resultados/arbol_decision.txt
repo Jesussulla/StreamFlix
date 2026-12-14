@@ -1,0 +1,191 @@
+ÁRBOL DE DECISIÓN: ¿recomendar la película?
+¿afinidad con el género ≤ 0.04? (16844 casos)
+  sí:
+    ¿afinidad con el género ≤ -0.20? (7592 casos)
+      sí:
+        ¿popularidad ≤ 0.95? (3797 casos)
+          sí:
+            → No recomendar  [3280 casos, 87 %]
+          no:
+            ¿exigencia del usuario ≤ 3.41? (517 casos)
+              sí:
+                → No recomendar  [285 casos, 77 %]
+              no:
+                ¿edad ≤ 42.50? (232 casos)
+                  sí:
+                    ¿nota de la crítica ≤ 7.90? (185 casos)
+                      sí:
+                        → No recomendar  [112 casos, 65 %]
+                      no:
+                        → Recomendar  [73 casos, 59 %]
+                  no:
+                    → Recomendar  [47 casos, 74 %]
+      no:
+        ¿nota media de otros ≤ 3.45? (3795 casos)
+          sí:
+            → No recomendar  [2080 casos, 72 %]
+          no:
+            ¿exigencia del usuario ≤ 3.33? (1715 casos)
+              sí:
+                → No recomendar  [685 casos, 67 %]
+              no:
+                ¿popularidad ≤ 0.98? (1030 casos)
+                  sí:
+                    ¿género principal = Drama? (791 casos)
+                      sí:
+                        → No recomendar  [141 casos, 68 %]
+                      no:
+                        → Recomendar  [650 casos, 56 %]
+                  no:
+                    → Recomendar  [239 casos, 71 %]
+  no:
+    ¿afinidad con el género ≤ 0.21? (9252 casos)
+      sí:
+        ¿exigencia del usuario ≤ 3.40? (2771 casos)
+          sí:
+            ¿exigencia del usuario ≤ 2.99? (1109 casos)
+              sí:
+                → No recomendar  [278 casos, 68 %]
+              no:
+                ¿afinidad con el género ≤ 0.13? (831 casos)
+                  sí:
+                    → No recomendar  [416 casos, 60 %]
+                  no:
+                    ¿popularidad ≤ 0.93? (415 casos)
+                      sí:
+                        → No recomendar  [266 casos, 51 %]
+                      no:
+                        → Recomendar  [149 casos, 66 %]
+          no:
+            ¿nota media de otros ≤ 3.37? (1662 casos)
+              sí:
+                ¿afinidad con el género ≤ 0.12? (749 casos)
+                  sí:
+                    → No recomendar  [339 casos, 53 %]
+                  no:
+                    ¿duración ≤ 85? (410 casos)
+                      sí:
+                        → No recomendar  [44 casos, 57 %]
+                      no:
+                        → Recomendar  [366 casos, 66 %]
+              no:
+                → Recomendar  [913 casos, 72 %]
+      no:
+        ¿exigencia del usuario ≤ 3.21? (6481 casos)
+          sí:
+            ¿afinidad con el género ≤ 0.36? (1630 casos)
+              sí:
+                ¿nota media de otros ≤ 3.62? (491 casos)
+                  sí:
+                    ¿exigencia del usuario ≤ 2.99? (398 casos)
+                      sí:
+                        → No recomendar  [159 casos, 56 %]
+                      no:
+                        → Recomendar  [239 casos, 61 %]
+                  no:
+                    → No recomendar  [93 casos, 66 %]
+              no:
+                ¿exigencia del usuario ≤ 2.93? (1139 casos)
+                  sí:
+                    ¿exigencia del usuario ≤ 2.73? (344 casos)
+                      sí:
+                        → No recomendar  [121 casos, 56 %]
+                      no:
+                        → Recomendar  [223 casos, 64 %]
+                  no:
+                    → Recomendar  [795 casos, 77 %]
+          no:
+            ¿exigencia del usuario ≤ 3.62? (4851 casos)
+              sí:
+                ¿nota de la crítica ≤ 6.50? (3161 casos)
+                  sí:
+                    ¿afinidad con el género ≤ 0.29? (390 casos)
+                      sí:
+                        → No recomendar  [59 casos, 53 %]
+                      no:
+                        → Recomendar  [331 casos, 69 %]
+                  no:
+                    → Recomendar  [2771 casos, 83 %]
+              no:
+                → Recomendar  [1690 casos, 90 %]
+
+
+ÁRBOL DE PERFIL (usuarios nuevos): ¿a qué grupo de gustos pertenece?
+¿edad ≤ 33? (600 casos)
+  sí:
+    ¿horario = Madrugada? (303 casos)
+      sí:
+        ¿edad ≤ 29.50? (59 casos)
+          sí:
+            → Suspenso y Crimen  [44 casos, 66 %]
+          no:
+            → Acción y Ciencia ficción  [15 casos, 67 %]
+      no:
+        ¿plan = Estándar? (244 casos)
+          sí:
+            ¿horario = Tarde? (111 casos)
+              sí:
+                → Drama y Romance  [37 casos, 62 %]
+              no:
+                ¿dispositivo = Laptop? (74 casos)
+                  sí:
+                    → Suspenso y Crimen  [20 casos, 45 %]
+                  no:
+                    → Drama y Romance  [54 casos, 37 %]
+          no:
+            ¿meses suscrito ≤ 31? (133 casos)
+              sí:
+                ¿plan = Básico? (76 casos)
+                  sí:
+                    → Suspenso y Crimen  [48 casos, 40 %]
+                  no:
+                    → Drama y Romance  [28 casos, 43 %]
+              no:
+                → Acción y Ciencia ficción  [57 casos, 60 %]
+  no:
+    ¿edad ≤ 44? (297 casos)
+      sí:
+        ¿plan = Básico? (183 casos)
+          sí:
+            ¿dispositivo = TV? (57 casos)
+              sí:
+                → Drama y Romance  [20 casos, 45 %]
+              no:
+                ¿dispositivo = Laptop? (37 casos)
+                  sí:
+                    → Suspenso y Crimen  [12 casos, 42 %]
+                  no:
+                    → Drama y Romance  [25 casos, 56 %]
+          no:
+            ¿dispositivo = Tablet? (126 casos)
+              sí:
+                → Animación y Fantasía  [16 casos, 81 %]
+              no:
+                ¿horario = Tarde? (110 casos)
+                  sí:
+                    → Animación y Fantasía  [44 casos, 50 %]
+                  no:
+                    → Drama y Romance  [66 casos, 33 %]
+      no:
+        ¿plan = Premium? (114 casos)
+          sí:
+            ¿dispositivo = Celular? (36 casos)
+              sí:
+                → Drama y Romance  [12 casos, 50 %]
+              no:
+                ¿edad ≤ 49? (24 casos)
+                  sí:
+                    → Suspenso y Crimen  [12 casos, 33 %]
+                  no:
+                    → Drama y Romance  [12 casos, 42 %]
+          no:
+            ¿dispositivo = TV? (78 casos)
+              sí:
+                ¿edad ≤ 51? (30 casos)
+                  sí:
+                    → Suspenso y Crimen  [16 casos, 44 %]
+                  no:
+                    → Drama y Romance  [14 casos, 64 %]
+              no:
+                → Drama y Romance  [48 casos, 75 %]
+

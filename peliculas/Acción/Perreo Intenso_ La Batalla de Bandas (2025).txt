@@ -1,0 +1,8 @@
+titulo: Perreo Intenso: La Batalla de Bandas
+generos: Acción, Comedia
+temas: Música y baile
+anio: 2025
+duracion: 96
+critica: 6.7
+clasificacion: +13
+sinopsis: Dos bandas de baile se enfrentan en la competencia más grande de la ciudad.

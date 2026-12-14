@@ -1,0 +1,8 @@
+titulo: Special Friends
+generos: Animación, Comedia, Aventura
+temas: Amistad, Estilo Pixar
+anio: 2023
+duracion: 94
+critica: 7.2
+clasificacion: ATP
+sinopsis: Dos amigos muy distintos viven una gran aventura en un reino de cuento.

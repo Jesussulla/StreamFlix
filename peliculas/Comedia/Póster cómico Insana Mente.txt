@@ -1,0 +1,8 @@
+titulo: Insana Mente
+generos: Comedia, Animación
+temas: La mente
+anio: 2024
+duracion: 93
+critica: 6.7
+clasificacion: ATP
+sinopsis: Una mente loca y una historia inolvidable: locura, risas y pura diversión.

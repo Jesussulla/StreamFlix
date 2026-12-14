@@ -1,0 +1,8 @@
+titulo: Cerebro en Huelga
+generos: Comedia, Fantasía
+temas: La mente
+anio: 2024
+duracion: 90
+critica: 6.8
+clasificacion: ATP
+sinopsis: El cerebro de un oficinista se declara en huelga y sus pensamientos salen a la calle.

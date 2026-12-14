@@ -1,0 +1,8 @@
+titulo: Venom: La Sombra que Vive
+generos: Terror, Acción
+temas: Superhéroes
+anio: 2024
+duracion: 99
+critica: 6.4
+clasificacion: +16
+sinopsis: El miedo tiene forma. Cuando el mal despierta, no hay escape.

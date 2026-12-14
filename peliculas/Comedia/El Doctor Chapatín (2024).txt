@@ -1,0 +1,8 @@
+titulo: El Doctor Chapatín
+generos: Comedia
+temas: Chespirito, Cultura latina
+anio: 2024
+duracion: 91
+critica: 6.9
+clasificacion: ATP
+sinopsis: Un doctor anciano con bolsa de papel atiende a los pacientes más raros del barrio.

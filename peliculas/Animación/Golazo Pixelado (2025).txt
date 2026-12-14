@@ -1,0 +1,8 @@
+titulo: Golazo Pixelado
+generos: Animación, Aventura
+temas: Fútbol, Estilo Pixar
+anio: 2025
+duracion: 96
+critica: 7.4
+clasificacion: ATP
+sinopsis: Una pelota de fútbol con vida sueña con entrar al arco en la final del mundial.

@@ -1,0 +1,8 @@
+titulo: La Mona
+generos: Terror
+temas: Terror paranormal
+anio: 2023
+duracion: 102
+critica: 7.0
+clasificacion: +16
+sinopsis: El capítulo más oscuro de los expedientes de terror. El mal nunca descansa.

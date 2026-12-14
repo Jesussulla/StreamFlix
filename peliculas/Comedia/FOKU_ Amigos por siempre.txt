@@ -1,0 +1,8 @@
+titulo: Foku: La Película
+generos: Comedia, Aventura
+temas: Anime, Amistad
+anio: 2023
+duracion: 102
+critica: 6.8
+clasificacion: +13
+sinopsis: Una historia llena de risas, locuras y amistad entre amigos por siempre.

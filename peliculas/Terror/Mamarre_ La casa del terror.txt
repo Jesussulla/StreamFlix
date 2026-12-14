@@ -1,0 +1,8 @@
+titulo: Mamarre
+generos: Terror
+temas: Terror paranormal
+anio: 2024
+duracion: 95
+critica: 6.5
+clasificacion: +16
+sinopsis: Una casa, una madre y una supervisión del terror. El terror también te observa.

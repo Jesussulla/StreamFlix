@@ -1,0 +1,8 @@
+titulo: Operación Letal
+generos: Acción
+temas: Estrellas de internet
+anio: 2021
+duracion: 108
+critica: 6.2
+clasificacion: +16
+sinopsis: Una agente tiene una sola misión y un solo objetivo. La belleza también es poder.

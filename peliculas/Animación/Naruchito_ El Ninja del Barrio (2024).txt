@@ -1,0 +1,8 @@
+titulo: Naruchito: El Ninja del Barrio
+generos: Animación, Acción
+temas: Anime, Artes marciales
+anio: 2024
+duracion: 97
+critica: 7.1
+clasificacion: ATP
+sinopsis: Un niño del barrio quiere ser el mejor ninja aunque nadie crea en él.

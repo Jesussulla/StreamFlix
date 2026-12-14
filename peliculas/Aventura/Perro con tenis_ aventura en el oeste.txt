@@ -1,0 +1,8 @@
+titulo: Perro con Tenis
+generos: Aventura, Comedia
+temas: Animales
+anio: 2025
+duracion: 88
+critica: 7.1
+clasificacion: ATP
+sinopsis: Un perro con tenis busca aventuras en el viejo oeste. Pequeño en tamaño, gigante en aventuras.

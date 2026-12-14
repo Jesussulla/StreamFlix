@@ -1,0 +1,8 @@
+titulo: La Therian y el Bagafurro
+generos: Romance, Comedia, Animación
+temas: Therians, Animales
+anio: 2025
+duracion: 96
+critica: 7.4
+clasificacion: ATP
+sinopsis: Dos almas, un destino y un plato de tallarines bajo la luna. Una historia de amor con mucho humor.

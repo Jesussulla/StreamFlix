@@ -1,0 +1,8 @@
+titulo: Mi Novio es Therian
+generos: Romance, Comedia
+temas: Therians, Animales
+anio: 2025
+duracion: 98
+critica: 7.1
+clasificacion: ATP
+sinopsis: Ella se enamora del chico nuevo del colegio, pero él solo sale de noche con orejas de lobo.

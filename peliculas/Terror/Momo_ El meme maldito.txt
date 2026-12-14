@@ -1,0 +1,8 @@
+titulo: Momo: El Meme Maldito
+generos: Terror
+temas: Terror paranormal
+anio: 2020
+duracion: 91
+critica: 6.3
+clasificacion: +16
+sinopsis: Algunos memes no deberían existir. Nunca debiste abrir ese mensaje.

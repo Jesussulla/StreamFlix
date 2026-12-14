@@ -1,0 +1,8 @@
+titulo: Una Navidad de Crikosos
+generos: Comedia
+temas: Navidad, Crikosos
+anio: 2023
+duracion: 94
+critica: 6.6
+clasificacion: ATP
+sinopsis: La Navidad más loca con los Crikosos.

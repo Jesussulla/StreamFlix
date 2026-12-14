@@ -1,0 +1,8 @@
+titulo: Son como Chamacos
+generos: Comedia
+temas: Familia, Amistad, Cultura latina
+anio: 2020
+duracion: 102
+critica: 6.9
+clasificacion: ATP
+sinopsis: Porque la vida es mejor con ellos: una historia llena de alegría, risas y grandes aventuras.

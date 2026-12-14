@@ -1,0 +1,8 @@
+titulo: La Mamutada del Folclor
+generos: Animación, Comedia
+temas: Cultura latina, Animales
+anio: 2024
+duracion: 94
+critica: 7.2
+clasificacion: ATP
+sinopsis: Una aventura llena de tradición y diversión en medio de la fiesta del pueblo.

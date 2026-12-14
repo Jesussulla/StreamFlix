@@ -1,0 +1,8 @@
+titulo: Mimarhuano Favorito
+generos: Comedia, Aventura
+temas: Villanos, Amistad
+anio: 2025
+duracion: 95
+critica: 7.2
+clasificacion: ATP
+sinopsis: La amistad también es una gran aventura, con minions y un villano muy favorito.

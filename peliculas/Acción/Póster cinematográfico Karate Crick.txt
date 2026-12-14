@@ -1,0 +1,8 @@
+titulo: Karate Crick
+generos: Acción, Comedia
+temas: Crikosos, Artes marciales
+anio: 2024
+duracion: 97
+critica: 7.0
+clasificacion: ATP
+sinopsis: Dos héroes y una misión: defender la justicia del barrio.

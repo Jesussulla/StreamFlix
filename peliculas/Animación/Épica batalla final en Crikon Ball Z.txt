@@ -1,0 +1,8 @@
+titulo: Crikon Ball Z: La Batalla Final
+generos: Animación, Acción
+temas: Crikosos, Artes marciales, Anime
+anio: 2023
+duracion: 98
+critica: 7.4
+clasificacion: ATP
+sinopsis: Una aventura épica está por comenzar: la batalla final.

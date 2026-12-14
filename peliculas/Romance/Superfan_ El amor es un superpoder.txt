@@ -1,0 +1,8 @@
+titulo: Superfan de su Relación
+generos: Romance, Comedia
+temas: Superhéroes
+anio: 2025
+duracion: 97
+critica: 7.0
+clasificacion: ATP
+sinopsis: Una mujer extraordinaria con un gran corazón. El amor también es un superpoder.

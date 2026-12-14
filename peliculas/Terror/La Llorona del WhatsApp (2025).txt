@@ -1,0 +1,8 @@
+titulo: La Llorona del WhatsApp
+generos: Terror
+temas: Terror paranormal, Fantasmas
+anio: 2025
+duracion: 88
+critica: 6.5
+clasificacion: +13
+sinopsis: Un audio de voz que llega a medianoche hace llorar a todos los que lo escuchan.

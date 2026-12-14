@@ -1,0 +1,8 @@
+titulo: Sweetie Fox: Guardiana del Reino
+generos: Fantasía, Aventura
+temas: Estrellas de internet
+anio: 2024
+duracion: 118
+critica: 7.3
+clasificacion: +13
+sinopsis: Cuando el reino cae, nace una leyenda que jamás será olvidada.

@@ -1,0 +1,8 @@
+titulo: Foco Panda: El Guerrero Dragón
+generos: Animación, Acción
+temas: Artes marciales, Animales, Estilo Pixar
+anio: 2022
+duracion: 95
+critica: 7.3
+clasificacion: ATP
+sinopsis: Pequeño en tamaño, gigante en valentía: una aventura épica de artes marciales.

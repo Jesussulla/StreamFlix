@@ -1,0 +1,8 @@
+titulo: Osito Perú
+generos: Animación, Aventura
+temas: Cultura latina, Animales, Estilo Pixar
+anio: 2025
+duracion: 92
+critica: 7.9
+clasificacion: ATP
+sinopsis: Un osito recorre los Andes con sus amigos en una aventura de amistad, valor y cultura.

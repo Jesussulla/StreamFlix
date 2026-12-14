@@ -1,0 +1,8 @@
+titulo: Panetón Mágico
+generos: Fantasía, Comedia
+temas: Navidad, Familia
+anio: 2023
+duracion: 94
+critica: 7.2
+clasificacion: ATP
+sinopsis: Un panetón que concede deseos une a una familia que no se hablaba hace años.

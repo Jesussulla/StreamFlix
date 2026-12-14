@@ -1,0 +1,8 @@
+titulo: El Niño del Agua
+generos: Aventura, Comedia, Acción
+temas: Superhéroes
+anio: 2025
+duracion: 90
+critica: 7.3
+clasificacion: ATP
+sinopsis: Pequeño en tamaño, gigante en valentía. La diversión también es una aventura.

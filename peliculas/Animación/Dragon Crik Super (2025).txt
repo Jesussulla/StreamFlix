@@ -1,0 +1,8 @@
+titulo: Dragon Crik Super
+generos: Animación, Acción
+temas: Anime, Crikosos
+anio: 2025
+duracion: 99
+critica: 7.0
+clasificacion: ATP
+sinopsis: Los Crikosos reúnen las siete esferas del barrio para pedir un deseo imposible.

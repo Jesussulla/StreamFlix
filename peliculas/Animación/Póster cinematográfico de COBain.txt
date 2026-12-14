@@ -1,0 +1,8 @@
+titulo: Cobain: A Love Story
+generos: Animación, Romance
+temas: Música y baile, Estilo Pixar
+anio: 2022
+duracion: 101
+critica: 6.9
+clasificacion: +13
+sinopsis: Un músico rebelde busca el amor y su propia voz en una historia de amor, aventura y valentía.

@@ -1,0 +1,8 @@
+titulo: Rápidos y Crikosos: Sin Diesel
+generos: Acción, Comedia
+temas: Crikosos
+anio: 2024
+duracion: 110
+critica: 6.8
+clasificacion: +13
+sinopsis: Acción, velocidad y adrenalina sin una gota de diésel.

@@ -1,0 +1,8 @@
+titulo: Coco: La Venganza de la Abuela
+generos: Animación, Comedia, Fantasía
+temas: Familia, Cultura latina, Estilo Pixar
+anio: 2021
+duracion: 98
+critica: 7.4
+clasificacion: ATP
+sinopsis: Cuando la abuela se enoja, hasta los pollos huyen.

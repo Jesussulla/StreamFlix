@@ -1,0 +1,8 @@
+titulo: La Última Pista
+generos: Acción, Terror
+temas: Estrellas de internet
+anio: 2022
+duracion: 112
+critica: 7.1
+clasificacion: +16
+sinopsis: Una detective encuentra una foto que lo cambia todo. Nadie es quien parece.

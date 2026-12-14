@@ -1,0 +1,8 @@
+titulo: Mañana te Cuento en Combi
+generos: Comedia, Aventura
+temas: Hecho en Perú, Amistad
+anio: 2008
+duracion: 94
+critica: 7.0
+clasificacion: +13
+sinopsis: Cuatro amigos cruzan Lima en una combi para llegar a la fiesta de promoción.

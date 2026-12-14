@@ -1,0 +1,8 @@
+titulo: BTS vs Ozuna
+generos: Acción
+temas: Música y baile
+anio: 2025
+duracion: 104
+critica: 7.1
+clasificacion: ATP
+sinopsis: Dos mundos y un solo escenario: un duelo de baile bajo la lluvia.

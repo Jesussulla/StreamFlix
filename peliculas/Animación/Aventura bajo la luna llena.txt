@@ -1,0 +1,8 @@
+titulo: Lluvia de Awa
+generos: Animación, Comedia, Aventura
+temas: Estilo Pixar
+anio: 2022
+duracion: 93
+critica: 7.0
+clasificacion: ATP
+sinopsis: Un inventor provoca una lluvia que nadie esperaba. Una historia de amor, aventura y grandes sueños.

@@ -1,0 +1,8 @@
+titulo: Los Locos Addams
+generos: Comedia, Fantasía
+temas: Familia, Fantasmas
+anio: 2021
+duracion: 99
+critica: 7.2
+clasificacion: +13
+sinopsis: Una familia muy especial, con un toque de terror y mucho humor.

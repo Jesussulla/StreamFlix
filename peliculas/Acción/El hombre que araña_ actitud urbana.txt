@@ -1,0 +1,8 @@
+titulo: El Hombre que Araña
+generos: Acción, Comedia
+temas: Superhéroes
+anio: 2022
+duracion: 99
+critica: 6.4
+clasificacion: +13
+sinopsis: Un héroe diferente, con mucho estilo y mucha actitud.

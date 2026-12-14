@@ -1,0 +1,8 @@
+titulo: Casper el Fantasma Chambeador
+generos: Fantasía, Comedia, Animación
+temas: Fantasmas, Amistad
+anio: 2024
+duracion: 91
+critica: 7.0
+clasificacion: ATP
+sinopsis: Un fantasma amigable consigue su primer trabajo asustando, pero no le sale nada.

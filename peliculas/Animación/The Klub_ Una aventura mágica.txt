@@ -1,0 +1,8 @@
+titulo: The Klub
+generos: Animación, Fantasía
+temas: Fantasmas, Estilo Pixar
+anio: 2023
+duracion: 96
+critica: 7.4
+clasificacion: ATP
+sinopsis: Un club de fantasmitas abre sus puertas a un niño nuevo. La aventura comienza aquí.

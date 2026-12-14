@@ -1,0 +1,6 @@
+﻿modelo;entrenamiento_ms;latencia_ms;recomendaciones_por_segundo
+Sistema actual (popularidad);0.1;0.021;46741
+Filtrado colaborativo;110.5;0.057;17666
+Basado en contenido;0.5;0.046;21561
+Árbol de decisión;227.7;0.182;5493
+Híbrido (propuesto);653.2;0.185;5412

@@ -1,0 +1,8 @@
+titulo: Asu Qué Tráfico
+generos: Comedia
+temas: Hecho en Perú, Familia
+anio: 2016
+duracion: 92
+critica: 6.8
+clasificacion: ATP
+sinopsis: Una familia queda atrapada tres días en el peor tráfico de la Vía Expresa.

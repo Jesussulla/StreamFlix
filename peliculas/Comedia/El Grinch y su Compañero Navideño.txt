@@ -1,0 +1,8 @@
+titulo: El Grinch y su Compañero
+generos: Comedia, Fantasía
+temas: Navidad, Villanos
+anio: 2024
+duracion: 96
+critica: 6.9
+clasificacion: ATP
+sinopsis: Esta Navidad, la diversión será infinita con un Grinch y su fiel compañero.

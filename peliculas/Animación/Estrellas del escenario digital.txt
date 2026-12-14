@@ -1,0 +1,8 @@
+titulo: Only Fanss
+generos: Animación, Comedia
+temas: Estrellas de internet, Música y baile, Estilo Pixar
+anio: 2024
+duracion: 98
+critica: 6.4
+clasificacion: ATP
+sinopsis: Una chica sueña con ser famosa en internet y descubre cuánto cuesta la fama digital.

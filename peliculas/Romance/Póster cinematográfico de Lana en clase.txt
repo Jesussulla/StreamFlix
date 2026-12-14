@@ -1,0 +1,8 @@
+titulo: Lana
+generos: Romance, Comedia
+temas: Estrellas de internet
+anio: 2021
+duracion: 104
+critica: 6.6
+clasificacion: +13
+sinopsis: Una estudiante con grandes planes y una sonrisa increíble se convierte en la chica que todos quieren.

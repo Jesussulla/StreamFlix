@@ -1,0 +1,8 @@
+titulo: El Chavito del Ocho: La Película
+generos: Comedia
+temas: Chespirito, Cultura latina, Familia
+anio: 2025
+duracion: 96
+critica: 7.6
+clasificacion: ATP
+sinopsis: Un niño que vive en un barril sueña con comer una torta de jamón. Fue sin querer queriendo.

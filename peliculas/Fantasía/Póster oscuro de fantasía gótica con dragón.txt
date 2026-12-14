@@ -1,0 +1,8 @@
+titulo: Diabética
+generos: Fantasía, Comedia
+temas: Villanos
+anio: 2022
+duracion: 106
+critica: 6.6
+clasificacion: +13
+sinopsis: El mal nunca se vio tan imponente. Del estudio que te trajo grandes aventuras.

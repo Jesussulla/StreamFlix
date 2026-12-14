@@ -1,0 +1,8 @@
+titulo: Therians en la Oficina
+generos: Comedia
+temas: Therians, Amistad
+anio: 2024
+duracion: 92
+critica: 6.8
+clasificacion: ATP
+sinopsis: Un equipo de oficina descubre que su nuevo jefe se cree zorro y todo se sale de control.

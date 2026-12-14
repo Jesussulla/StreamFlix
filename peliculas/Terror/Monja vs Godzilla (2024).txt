@@ -1,0 +1,8 @@
+titulo: Monja vs Godzilla
+generos: Terror, Acción
+temas: Curas contra monstruos
+anio: 2024
+duracion: 95
+critica: 6.0
+clasificacion: +13
+sinopsis: Una monja retirada es la última esperanza cuando un lagarto gigante ataca la ciudad.

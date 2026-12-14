@@ -1,0 +1,8 @@
+titulo: Cristino
+generos: Animación, Aventura
+temas: Fútbol, Estilo Pixar
+anio: 2025
+duracion: 97
+critica: 7.8
+clasificacion: ATP
+sinopsis: Un pequeño cabrito sueña con ser el mejor del fútbol. Sueña, juega y triunfa.

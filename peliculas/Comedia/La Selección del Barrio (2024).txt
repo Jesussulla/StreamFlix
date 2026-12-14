@@ -1,0 +1,8 @@
+titulo: La Selección del Barrio
+generos: Comedia, Aventura
+temas: Fútbol, Amistad, Cultura latina
+anio: 2024
+duracion: 99
+critica: 7.2
+clasificacion: ATP
+sinopsis: Un equipo de vecinos sin talento se inscribe en el campeonato más importante del distrito.

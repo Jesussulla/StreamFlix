@@ -1,0 +1,8 @@
+titulo: Noche de Paz, Noche de Susto
+generos: Terror, Comedia
+temas: Navidad, Fantasmas
+anio: 2024
+duracion: 90
+critica: 6.4
+clasificacion: +13
+sinopsis: El espíritu de las Navidades pasadas se queda a vivir en la casa y no quiere irse.

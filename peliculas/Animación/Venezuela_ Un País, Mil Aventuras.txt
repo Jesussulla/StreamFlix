@@ -1,0 +1,8 @@
+titulo: Venezuela
+generos: Animación, Aventura
+temas: Cultura latina, Estilo Pixar
+anio: 2024
+duracion: 99
+critica: 7.6
+clasificacion: ATP
+sinopsis: Un grupo de niños recorre su país en un viaje lleno de cultura, alegría y esperanza.

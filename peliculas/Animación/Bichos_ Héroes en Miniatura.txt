@@ -1,0 +1,8 @@
+titulo: Bichos
+generos: Animación, Aventura
+temas: Fútbol, Estilo Pixar, Animales
+anio: 2023
+duracion: 95
+critica: 7.5
+clasificacion: ATP
+sinopsis: Pequeños héroes, grandes aventuras: una gran aventura en miniatura.

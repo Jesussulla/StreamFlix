@@ -1,0 +1,85 @@
+id;titulo;anio;duracion;generos;director;pais;clasificacion;nota_critica;sinopsis
+P001;Último Disparo;2019;112;Acción|Crimen;Diego Montoya;México;+14;7.4;Un exagente vuelve a su ciudad para saldar una deuda con la mafia que destruyó a su familia.
+P002;Velocidad Cero;2022;104;Acción|Suspenso;Tomás Herrera;Chile;+14;7.1;Un tren sin frenos cruza la cordillera con doscientos pasajeros y un solo maquinista despierto.
+P003;Operación Cóndor Negro;2021;126;Acción|Aventura;Diego Montoya;Perú;+14;7.8;Un equipo de rescate entra a la selva para encontrar a una piloto desaparecida.
+P004;Fuego Cruzado;2016;98;Acción|Crimen;Bruno Castillo;EE.UU.;+18;6.2;Dos policías rivales deben trabajar juntos cuando un robo sale mal.
+P005;La Ruta del Oro;2014;118;Aventura|Acción;Mateo Quispe;Chile;+7;7.0;Tres amigos siguen un mapa antiguo a través del desierto de Atacama.
+P006;Puño de Hierro;2018;101;Acción|Drama;Bruno Castillo;Argentina;+14;6.8;Un boxeador retirado entrena a su hija para la pelea más importante de su vida.
+P007;Zona Roja;2023;115;Acción|Ciencia ficción;Tomás Herrera;EE.UU.;+14;6.9;En una ciudad cerrada por un virus, una mensajera cruza la zona prohibida.
+P008;Cazadores del Pacífico;2012;109;Aventura;Mateo Quispe;Perú;+7;6.5;Un grupo de buzos busca un galeón hundido frente a las costas del norte.
+P009;El Escape;2020;97;Acción|Suspenso;Gabriel Torres;Colombia;+14;7.2;Un ingeniero inocente planea su salida de una cárcel de máxima seguridad.
+P010;Altitud;2017;121;Aventura|Drama;Mateo Quispe;Perú;+7;8.1;Una escaladora intenta llegar a la cima del Huascarán tras perder a su compañero.
+P011;Código Halcón;2024;110;Acción|Crimen|Suspenso;Diego Montoya;México;+18;7.5;Una hacker y un agente persiguen a una red que roba datos bancarios.
+P012;Tormenta de Acero;2025;132;Acción|Ciencia ficción;Tomás Herrera;EE.UU.;+14;7.3;Pilotos de robots gigantes defienden el último puerto libre del planeta.
+P013;Cartas a Valparaíso;2015;108;Romance|Drama;Lucía Ferrer;Chile;+14;7.9;Dos desconocidos se enamoran escribiéndose cartas que nunca llegan a tiempo.
+P014;Un Verano en Cusco;2019;95;Romance|Comedia;Valeria Ríos;Perú;APT;7.0;Una guía turística y un viajero despistado recorren el Valle Sagrado.
+P015;Lo Que Nunca Dijimos;2021;117;Drama|Romance;Lucía Ferrer;España;+14;8.2;Diez años después, dos exnovios se encuentran en el funeral de un amigo.
+P016;El Último Baile;2011;124;Drama|Romance;Elena Morales;Argentina;+14;7.6;Una pareja de tango se prepara para su última función antes de separarse.
+P017;Amor en Tiempos de Wifi;2023;92;Comedia|Romance;Valeria Ríos;México;APT;6.4;Dos vecinos que se odian descubren que chatean entre ellos sin saberlo.
+P018;La Casa de las Buganvillas;2018;131;Drama;Elena Morales;Colombia;+14;8.4;Tres generaciones de mujeres cuidan una casa familiar que el banco quiere quitarles.
+P019;Dos Boletos a Lisboa;2022;99;Romance|Comedia;Valeria Ríos;España;APT;6.7;Un viaje ganado en un sorteo junta a dos personas que no se soportan.
+P020;Mientras Llueve;2016;103;Drama|Romance;Lucía Ferrer;Perú;+14;7.3;Un apagón deja atrapados a dos extraños en una librería durante toda la noche.
+P021;Segunda Oportunidad;2024;112;Drama;Renata Vidal;Brasil;+14;7.7;Un padre sale de prisión e intenta recuperar la confianza de su hijo.
+P022;Café para Dos;2020;88;Romance|Comedia;Valeria Ríos;Colombia;APT;6.3;La dueña de una cafetería y un crítico gastronómico chocan desde el primer día.
+P023;La Promesa del Faro;2013;115;Romance|Drama;Elena Morales;Chile;+7;7.1;Una mujer vuelve a la isla donde creció para cumplir una promesa de su madre.
+P024;Hermanas;2025;106;Drama|Comedia;Renata Vidal;Argentina;+14;7.8;Cuatro hermanas viajan juntas para esparcir las cenizas de su padre.
+P025;La Niña del Pozo;2017;94;Terror;Joaquín Paredes;México;+18;6.6;Una familia se muda a una hacienda donde algo vive en el fondo del pozo.
+P026;No Abras la Puerta;2021;89;Terror|Suspenso;Joaquín Paredes;España;+18;7.0;Una niñera recibe llamadas que le piden no abrir la puerta del sótano.
+P027;El Hospital Abandonado;2015;97;Terror;Nicolás Cárdenas;Argentina;+18;5.9;Cuatro estudiantes graban un video viral dentro de un hospital cerrado.
+P028;Susurros;2023;101;Terror|Suspenso;Joaquín Paredes;Chile;+18;7.4;Una mujer sorda recupera el oído y empieza a escuchar voces en su casa.
+P029;La Última Cabaña;2019;92;Terror;Nicolás Cárdenas;EE.UU.;+18;6.1;Un fin de semana en el bosque se vuelve una pesadilla sin señal ni salida.
+P030;Reflejo;2022;105;Suspenso|Terror;Sofía Mendoza;Colombia;+14;7.2;Un espejo antiguo muestra lo que pasará en la casa al día siguiente.
+P031;Noche Sin Luna;2012;86;Terror;Nicolás Cárdenas;Perú;+18;5.6;Un pueblo andino guarda un secreto que solo aparece cuando no hay luna.
+P032;El Sótano;2024;98;Terror|Suspenso;Joaquín Paredes;México;+18;6.9;Un agente inmobiliario descubre una puerta que no aparece en los planos.
+P033;Señales;2018;110;Suspenso|Ciencia ficción;Sofía Mendoza;Chile;+14;7.6;Un radiotelescopio capta un mensaje que solo una científica sabe leer.
+P034;La Muñeca de Porcelana;2014;90;Terror;Nicolás Cárdenas;España;+18;5.8;Una muñeca heredada cambia de lugar cada noche en la casa de una enfermera.
+P035;Aislados;2020;99;Suspenso|Terror;Sofía Mendoza;Argentina;+14;7.1;Seis investigadores en la Antártida sospechan que uno de ellos no es humano.
+P036;Marea Negra;2025;103;Terror|Aventura;Joaquín Paredes;Brasil;+18;6.7;Pescadores encuentran algo vivo dentro de una mancha de petróleo.
+P037;El Pequeño Inventor;2018;88;Animación|Comedia;Camila Duarte;México;APT;7.5;Un niño construye un robot con basura para ganar la feria de ciencias.
+P038;Pingüinos al Rescate;2021;85;Animación|Aventura;Camila Duarte;Chile;APT;7.0;Una colonia de pingüinos viaja al norte para salvar a su amigo atrapado.
+P039;La Abuela Superheroína;2019;94;Comedia|Fantasía;Andrea Salas;Colombia;APT;6.6;Una abuela descubre que sus pastillas le dan superpoderes.
+P040;El Bosque de los Deseos;2016;91;Animación|Fantasía;Camila Duarte;Perú;APT;7.7;Una niña entra a un bosque donde cada árbol cumple un deseo con un costo.
+P041;Mi Perro es Detective;2023;83;Comedia|Animación;Andrea Salas;Argentina;APT;6.8;Un perro investiga quién se roba las galletas de todo el barrio.
+P042;Vacaciones Desastrosas;2017;96;Comedia;Andrea Salas;México;+7;6.0;Una familia sale de viaje y todo lo que puede fallar, falla.
+P043;El Dragón Vegetariano;2022;87;Animación|Fantasía|Comedia;Camila Duarte;España;APT;7.3;Un dragón que no quiere asustar a nadie abre un restaurante en el pueblo.
+P044;Campamento Lunar;2024;90;Animación|Ciencia ficción;Camila Duarte;EE.UU.;APT;7.1;Unos niños ganan un viaje a un campamento de verano en la Luna.
+P045;La Familia Ruiz;2014;99;Comedia;Andrea Salas;Perú;+7;6.2;Los Ruiz fingen ser una familia perfecta para un concurso de televisión.
+P046;Escuela de Magos;2020;112;Fantasía|Aventura;Gabriel Torres;Argentina;+7;7.0;Una alumna sin talento para la magia debe salvar su escuela.
+P047;Robi y el Volcán;2013;84;Animación|Aventura;Camila Duarte;Perú;APT;6.4;Un robot explorador busca a su creador en una isla volcánica.
+P048;Papá por un Día;2025;93;Comedia;Andrea Salas;Colombia;APT;6.5;Un soltero cuida a sus tres sobrinos durante un fin de semana caótico.
+P049;Horizonte 2190;2019;134;Ciencia ficción|Drama;Inés Calderón;España;+14;8.3;La última nave de la Tierra debe decidir a quién despertar del sueño criogénico.
+P050;La Última Colonia;2022;128;Ciencia ficción|Aventura;Inés Calderón;EE.UU.;+14;7.6;Colonos en Marte pierden contacto con la Tierra y deben sobrevivir solos.
+P051;El Reino de Ceniza;2018;141;Fantasía|Aventura;Gabriel Torres;Argentina;+14;7.9;Una herrera forja la espada que puede terminar una guerra de cien años.
+P052;Paradoja;2016;115;Ciencia ficción|Suspenso;Inés Calderón;Chile;+14;8.0;Un físico recibe un correo enviado por él mismo desde el futuro.
+P053;Los Guardianes del Eclipse;2023;137;Fantasía|Acción;Gabriel Torres;México;+14;7.2;Cinco guardianes tienen una noche para evitar que el sol no vuelva a salir.
+P054;Memoria Artificial;2021;118;Ciencia ficción|Drama;Inés Calderón;Perú;+14;8.1;Una ingeniera entrena una inteligencia artificial con los recuerdos de su madre.
+P055;Órbita;2014;109;Ciencia ficción;Tomás Herrera;EE.UU.;+7;7.0;Dos astronautas quedan varados en una estación espacial sin combustible.
+P056;La Espada de Ámbar;2011;132;Fantasía|Aventura;Gabriel Torres;España;+7;7.4;Un aprendiz de mago y una ladrona buscan una espada perdida.
+P057;Planeta Silencio;2024;104;Ciencia ficción|Terror;Sofía Mendoza;Brasil;+18;6.8;La tripulación de una nave minera descubre que el planeta escucha.
+P058;El Archivo del Tiempo;2020;122;Ciencia ficción|Fantasía;Inés Calderón;Colombia;+7;7.5;Una bibliotecaria encuentra libros que cambian el pasado al leerlos.
+P059;Nexo;2025;119;Ciencia ficción|Acción;Tomás Herrera;México;+14;7.1;Un repartidor puede ver los pensamientos de quien toca durante diez segundos.
+P060;Tierra de Gigantes;2017;126;Fantasía;Gabriel Torres;Chile;+7;7.3;Un pueblo pequeño convive con gigantes que duermen bajo las montañas.
+P061;Amazonía Viva;2020;85;Documental;Rafael Núñez;Perú;APT;8.6;Un año entero filmando la vida de un solo árbol en la selva peruana.
+P062;Los Últimos Glaciares;2023;78;Documental;Rafael Núñez;Perú;APT;8.4;Científicos miden cómo desaparecen los glaciares de los Andes.
+P063;Hambre de Gol;2018;92;Documental|Drama;Rafael Núñez;Argentina;APT;7.9;Niños de un barrio humilde se preparan para un torneo nacional de fútbol.
+P064;La Ruta del Café;2016;81;Documental;Renata Vidal;Colombia;APT;7.6;El viaje de un grano de café desde la chacra hasta la taza.
+P065;Voces del Ande;2021;96;Documental|Drama;Rafael Núñez;Perú;APT;8.2;Músicos de pueblos altoandinos luchan para que su música no se pierda.
+P066;Código Abierto;2024;88;Documental;Renata Vidal;Chile;APT;8.0;Jóvenes programadores de Latinoamérica crean inteligencia artificial en sus casas.
+P067;El Juicio del Siglo;2019;102;Documental|Crimen;Rafael Núñez;México;+14;8.3;La historia real de un juicio que cambió las leyes de un país.
+P068;Mar de Plástico;2022;74;Documental;Renata Vidal;España;APT;7.8;Buzos y pescadores muestran cuánto plástico hay en el fondo del mar.
+P069;Maestros;2015;99;Drama|Documental;Elena Morales;Perú;APT;8.0;Una profesora rural camina dos horas cada día para dar clases.
+P070;Cocina de Mercado;2025;80;Documental;Renata Vidal;Perú;APT;7.4;Cocineras de mercado comparten las recetas que aprendieron de sus abuelas.
+P071;El Testigo;2017;113;Crimen|Suspenso;Bruno Castillo;Argentina;+14;7.5;El único testigo de un asesinato pierde la memoria antes del juicio.
+P072;Caso Cerrado: Lima 1998;2020;121;Crimen|Drama;Diego Montoya;Perú;+14;8.0;Un periodista reabre un crimen que la policía archivó hace veinte años.
+P073;La Herencia;2022;108;Suspenso|Drama;Sofía Mendoza;España;+14;7.3;Una familia se reúne para leer un testamento y nadie sale de la casa.
+P074;Doble Identidad;2015;106;Crimen|Suspenso;Bruno Castillo;México;+14;6.7;Una policía infiltrada empieza a olvidar quién es en realidad.
+P075;Cifras Rojas;2019;117;Crimen;Diego Montoya;Colombia;+14;7.0;Un contador descubre que su empresa lava dinero para un cartel.
+P076;Bajo Sospecha;2023;104;Suspenso|Crimen;Sofía Mendoza;Chile;+14;7.2;Todos en un edificio tienen un motivo para la muerte del portero.
+P077;Los Intocables del Puerto;2013;125;Crimen|Acción;Bruno Castillo;Brasil;+18;6.9;Un fiscal joven enfrenta a la banda que controla el puerto del Callao.
+P078;Huella Digital;2024;111;Crimen|Ciencia ficción;Tomás Herrera;EE.UU.;+14;6.8;En el futuro, un detective investiga un crimen cometido por un robot.
+P079;Silencio en la Sala;2018;119;Crimen|Drama;Elena Morales;Argentina;+14;7.8;Una abogada defiende a la persona que más odia en el mundo.
+P080;La Desaparición de Clara;2021;102;Suspenso;Sofía Mendoza;Perú;+14;7.4;Una estudiante desaparece y cada pista lleva a alguien de su familia.
+P081;Red de Mentiras;2025;109;Crimen|Suspenso;Diego Montoya;España;+14;7.0;Una periodista descubre que su fuente principal no existe.
+P082;El Robo del Museo;2016;100;Crimen|Comedia;Andrea Salas;Chile;+7;6.6;Unos jubilados planean robar el cuadro que les quitaron de jóvenes.
+P083;Risa Garantizada;2021;90;Comedia;Andrea Salas;México;+14;6.1;Un comediante en crisis tiene una semana para escribir su mejor show.
+P084;Noche de Graduación;2024;94;Comedia|Romance;Valeria Ríos;Colombia;+7;6.4;Cuatro amigos intentan que su última noche de colegio sea inolvidable.

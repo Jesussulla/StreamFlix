@@ -1,0 +1,163 @@
+══════════════════════════════════════════════════════
+  STREAMFLIX · SISTEMA DE RECOMENDACIÓN DE PELÍCULAS
+══════════════════════════════════════════════════════
+Curso: Artificial Intelligence with Machine Learning in Java (PIAD-428)
+Datos ficticios generados con semilla 42 (resultados reproducibles)
+
+
+1. Datos
+────────
+Películas: 84 | Usuarios: 600 | Visualizaciones: 16844
+Densidad de la matriz: 33.4 % | Con nota explícita: 77.4 % | Nota promedio: 3.36
+Archivos: datos/usuarios.csv, datos/interacciones.csv
+
+2. Patrones y correlaciones
+───────────────────────────
+  Nota del usuario vs. porcentaje visto            r =  0.898 (fuerte)
+  Duración de la película vs. porcentaje visto     r =  0.100 (casi nula)
+  Nota de la crítica vs. nota media de usuarios    r =  0.719 (fuerte)
+  Cantidad de vistas vs. nota media                r =  0.587 (moderada)
+  Edad vs. gusto por Documental                    r =  0.369 (moderada)
+  Edad vs. gusto por Terror                        r = -0.232 (débil)
+  Géneros que se ven juntos (correlación más alta):
+     Drama + Romance: 0.65
+     Suspenso + Crimen: 0.64
+     Aventura + Fantasía: 0.61
+     Fantasía + Animación: 0.57
+     Comedia + Romance: 0.52
+
+3. Grupos de gustos (K-Means)
+─────────────────────────────
+  k =  2  inercia =   982.49  silueta = 0.216
+  k =  3  inercia =   803.76  silueta = 0.214
+  k =  4  inercia =   711.52  silueta = 0.200
+  k =  5  inercia =   638.69  silueta = 0.199
+  k =  6  inercia =   605.91  silueta = 0.180
+  k =  7  inercia =   579.17  silueta = 0.163
+  k =  8  inercia =   564.62  silueta = 0.142
+  k =  9  inercia =   546.68  silueta = 0.139
+  k = 10  inercia =   534.99  silueta = 0.136
+  Elegido k = 4 (mejor silueta con k >= 4). Pureza frente a los grupos reales: 60.0 %
+     Grupo 1: Suspenso y Crimen                166 usuarios
+     Grupo 2: Animación y Fantasía              97 usuarios
+     Grupo 3: Drama y Romance                  202 usuarios
+     Grupo 4: Acción y Ciencia ficción         135 usuarios
+
+4. Entrenamiento de modelos con todos los datos
+───────────────────────────────────────────────
+  Sistema actual: géneros más vistos = Drama, Crimen, Suspenso
+  Híbrido entrenado en 1521 ms. Pesos: colaborativo 0.7, contenido 0.1, árbol 0.2
+  Árbol de decisión: 55 nodos, 28 hojas, profundidad 6
+  Importancia de cada característica:
+     afinidad con el género      82.0 %  █████████████████████████████████
+     exigencia del usuario       10.2 %  ████
+     nota media de otros          3.6 %  █
+     popularidad                  2.4 %  █
+     nota de la crítica           0.9 %  
+     género principal             0.5 %  
+     edad                         0.3 %  
+     duración                     0.1 %  
+
+  Primeros niveles del árbol:
+    ¿afinidad con el género ≤ 0.04? (16844 casos)
+      sí:
+        ¿afinidad con el género ≤ -0.20? (7592 casos)
+          sí:
+            ¿popularidad ≤ 0.95? (3797 casos)
+              sí:
+                → No recomendar  [3280 casos, 87 %]
+              no:
+                ¿exigencia del usuario ≤ 3.41? (517 casos)
+                  sí:
+                    → No recomendar  [285 casos, 77 %]
+                  no:
+                    ¿edad ≤ 42.50? (232 casos)
+                      sí:
+                        ¿nota de la crítica ≤ 7.90? (185 casos)
+                          sí:
+                            → No recomendar  [112 casos, 65 %]
+                          no:
+    ...
+
+5. Validación cruzada (5 particiones)
+─────────────────────────────────────
+   Vuelta 1 de 5 lista (13475 para entrenar, 3369 para probar)
+   Vuelta 2 de 5 lista (13475 para entrenar, 3369 para probar)
+   Vuelta 3 de 5 lista (13475 para entrenar, 3369 para probar)
+   Vuelta 4 de 5 lista (13475 para entrenar, 3369 para probar)
+   Vuelta 5 de 5 lista (13476 para entrenar, 3368 para probar)
+
+  Modelo                            RMSE     MAE  Prec@10   Rec@10  NDCG@10 Cobertura      F1
+  Sistema actual (popularidad)     1.047   0.879     8.7%    27.3%    0.213       36%   49.0%
+  Filtrado colaborativo            0.839   0.666    20.0%    63.2%    0.458      100%   76.3%
+  Basado en contenido              0.864   0.678    18.0%    57.1%    0.415      100%   75.3%
+  Árbol de decisión                1.066   0.843    18.6%    58.5%    0.406      100%   71.9%
+  Híbrido (propuesto)              0.810   0.644    20.6%    65.1%    0.476      100%   75.9%
+
+  Usuarios nuevos (árbol de perfil): acierta el grupo 40.5 % (azar informado: 33.7 %)
+  Precisión@10 para usuarios nuevos: árbol 29.4 % vs. sistema actual 28.2 %
+
+6. Comparación con el sistema actual (prueba A/B simulada)
+──────────────────────────────────────────────────────────
+  Sistema               Reproduce   Min/sesión Satisfacción  Satisfechos  Horas/mes
+  Sistema actual             8.7%         74.2         3.62        15.9%       24.7
+  Solo colaborativo         16.7%        147.9         3.97        41.0%       49.3
+  Solo contenido            14.8%        126.3         3.94        36.5%       42.1
+  Híbrido propuesto         17.0%        149.7         3.98        42.2%       49.9
+  Mejora del híbrido: +102 % tiempo de visualización, +10 % satisfacción media
+
+7. Recursividad
+───────────────
+  Catálogo como árbol: 84 películas, profundidad 3
+  Ruta de 'Paradoja': Catálogo StreamFlix > Ciencia ficción > 2010s
+  Terror con nota de crítica >= 7 (búsqueda recursiva): [No Abras la Puerta (2021), Susurros (2023)]
+    Catálogo StreamFlix (84)
+      Acción (9)
+        2010s (3)
+        2020s (6)
+      Aventura (3)
+        2010s (3)
+      Comedia (8)
+        2020s (5)
+    ...
+
+8. Pruebas de rendimiento
+─────────────────────────
+  Sistema actual (popularidad)   entrena      0.1 ms | responde  0.021 ms |  46741 recomendaciones/s
+  Filtrado colaborativo          entrena    110.5 ms | responde  0.057 ms |  17666 recomendaciones/s
+  Basado en contenido            entrena      0.5 ms | responde  0.046 ms |  21561 recomendaciones/s
+  Árbol de decisión              entrena    227.7 ms | responde  0.182 ms |   5493 recomendaciones/s
+  Híbrido (propuesto)            entrena    653.2 ms | responde  0.185 ms |   5412 recomendaciones/s
+  Escalabilidad:
+     300 usuarios: híbrido entrena en 137.1 ms y responde en 0.149 ms
+     600 usuarios: híbrido entrena en 409.5 ms y responde en 0.177 ms
+    1200 usuarios: híbrido entrena en 954.9 ms y responde en 0.177 ms
+    2400 usuarios: híbrido entrena en 3183.4 ms y responde en 0.171 ms
+  Ordenar   1000 puntajes: merge sort recursivo    0.10 ms | selección iterativa     1.23 ms
+  Ordenar   5000 puntajes: merge sort recursivo    0.82 ms | selección iterativa    10.24 ms
+  Ordenar  20000 puntajes: merge sort recursivo    2.29 ms | selección iterativa   138.46 ms
+  Árbol: 1.34 µs por predicción (recorrido recursivo)
+  Explorar similares (profundidad 4): 37 llamadas con memoria vs 350 sin memoria
+  Memoria usada por la JVM: 218 MB
+
+9. Ejemplo de recomendación
+───────────────────────────
+  Usuario U0007 · Óscar Ramos · 32 años · grupo: Acción y Ciencia ficción
+   4.37 ★  Tormenta de Acero              Porque te gustó Nexo
+   4.32 ★  Zona Roja                      Porque te gustó Nexo
+   4.07 ★  Pingüinos al Rescate           Porque te gustó Robi y el Volcán
+   3.97 ★  Cazadores del Pacífico         Porque te gustó Altitud
+   3.91 ★  Escuela de Magos               Porque te gustó La Espada de Ámbar
+  Camino en el árbol para la primera:
+     ¿afinidad con el género ≤ 0.04? → no
+     ¿afinidad con el género ≤ 0.21? → no
+     ¿exigencia del usuario ≤ 3.21? → no
+     ¿exigencia del usuario ≤ 3.62? → sí
+     ¿nota de la crítica ≤ 6.50? → no
+     Decisión: Recomendar (83 % de 2771 casos)
+
+10. Exportación
+───────────────
+  web/data/datos.js y carpeta resultados/ actualizados
+
+Tiempo total: 20.9 s

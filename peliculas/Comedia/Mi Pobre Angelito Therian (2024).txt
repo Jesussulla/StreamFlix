@@ -1,0 +1,8 @@
+titulo: Mi Pobre Angelito Therian
+generos: Comedia
+temas: Navidad, Therians
+anio: 2024
+duracion: 95
+critica: 6.9
+clasificacion: ATP
+sinopsis: Olvidado en Navidad, un niño con orejas de gato defiende su casa de dos ladrones torpes.

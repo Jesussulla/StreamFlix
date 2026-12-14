@@ -1,0 +1,8 @@
+titulo: El Expreso de los Crikosos
+generos: Comedia, Aventura
+temas: Navidad, Crikosos
+anio: 2025
+duracion: 97
+critica: 6.7
+clasificacion: ATP
+sinopsis: Tres amigos se suben a un tren mágico para entregar regalos antes de Nochebuena.
